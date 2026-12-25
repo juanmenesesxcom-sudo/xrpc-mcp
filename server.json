@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "sh.xrpc/mcp",
+  "title": "XRPC Multi-Chain Blockchain RPC",
+  "description": "Zero-KYC multi-chain RPC (ETH, Arbitrum, BSC, Polygon, Optimism, BTC, debug_trace) + L402/x402.",
+  "version": "1.0.0",
+  "websiteUrl": "https://xrpc.sh",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xrpc.sh/mcp"
+    }
+  ]
+}
