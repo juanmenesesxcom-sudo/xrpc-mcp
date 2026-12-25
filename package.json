@@ -1,8 +1,8 @@
 {
   "name": "xrpc-mcp",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "mcpName": "sh.xrpc/mcp",
-  "description": "Official MCP stdio bridge for xrpc.sh / xrpc.cl zero-KYC multi-chain blockchain RPC, Lightning L402, and Base USDC x402.",
+  "description": "Official MCP stdio bridge for xrpc.sh / xrpc.cl — zero-KYC multi-chain RPC (21 tools: Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot, Anti-Drainer, Webhooks), Lightning L402, and Base USDC x402.",
   "homepage": "https://xrpc.sh",
   "repository": {
     "type": "git",
@@ -32,10 +32,22 @@
     "ethereum",
     "base",
     "arbitrum",
+    "optimism",
+    "polygon",
+    "bsc",
+    "solana",
     "bitcoin",
+    "monero",
     "lightning",
     "l402",
     "x402",
+    "anti-mev",
+    "honeypot",
+    "gas-oracle",
+    "evm-simulation",
+    "webhooks",
+    "ai-agents",
+    "crypto-payments",
     "xrpc"
   ]
 }

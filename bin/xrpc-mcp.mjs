@@ -9,12 +9,28 @@ import readline from "node:readline";
 
 const MCP_URL = process.env.XRPC_MCP_URL || "https://xrpc.sh/mcp";
 const API_KEY = process.env.XRPC_API_KEY || "";
+const PKG_VERSION = "1.4.0";
+
+if (process.argv.includes("--version") || process.argv.includes("-v")) {
+  process.stdout.write(`${PKG_VERSION}\n`);
+  process.exit(0);
+}
+if (process.argv.includes("--help") || process.argv.includes("-h")) {
+  process.stdout.write(
+    `xrpc-mcp v${PKG_VERSION}\n` +
+      `Official stdio-to-Streamable-HTTP bridge for https://xrpc.sh/mcp (mirror: https://xrpc.cl/mcp)\n` +
+      `Env vars:\n` +
+      `  XRPC_MCP_URL  Remote MCP endpoint (default: https://xrpc.sh/mcp)\n` +
+      `  XRPC_API_KEY  Optional API key (or call xrpc_register inside MCP)\n`
+  );
+  process.exit(0);
+}
 
 function buildHeaders() {
   const headers = {
     "Content-Type": "application/json",
     "Accept": "application/json, text/event-stream",
-    "User-Agent": "xrpc-mcp-server/1.0.0",
+    "User-Agent": `xrpc-mcp-server/${PKG_VERSION}`,
   };
   if (API_KEY) {
     headers["X-API-Key"] = API_KEY;
