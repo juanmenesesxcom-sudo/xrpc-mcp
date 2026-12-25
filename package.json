@@ -1,0 +1,41 @@
+{
+  "name": "xrpc-mcp",
+  "version": "1.0.0",
+  "mcpName": "sh.xrpc/mcp",
+  "description": "Official MCP stdio bridge for xrpc.sh / xrpc.cl zero-KYC multi-chain blockchain RPC, Lightning L402, and Base USDC x402.",
+  "homepage": "https://xrpc.sh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juanmenesesxcom-sudo/xrpc-mcp.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "bin": {
+    "xrpc-mcp": "bin/xrpc-mcp.mjs",
+    "xrpc-mcp-server": "bin/xrpc-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "keywords": [
+    "mcp",
+    "rpc",
+    "blockchain",
+    "ethereum",
+    "base",
+    "arbitrum",
+    "bitcoin",
+    "lightning",
+    "l402",
+    "x402",
+    "xrpc"
+  ]
+}
