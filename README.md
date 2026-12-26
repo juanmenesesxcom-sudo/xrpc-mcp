@@ -1,5 +1,7 @@
 # `xrpc-mcp`
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/juanmenesesxcom-sudo/xrpc-mcp)
+
 Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **21 MCP tools**, **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
 
 ## Quick Setup (Remote Streamable HTTP — Recommended)
