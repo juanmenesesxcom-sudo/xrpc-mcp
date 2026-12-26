@@ -2,6 +2,8 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/juanmenesesxcom-sudo/xrpc-mcp)
 [![xrpc-mcp MCP server](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-juanmenesesxcom-sudo-xrpc-mcp-7d520bec/badge.svg)](https://www.tensorblock.co/mcp/servers/github-juanmenesesxcom-sudo-xrpc-mcp-7d520bec)
+
 
 Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **21 MCP tools**, **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
 
