@@ -1,6 +1,7 @@
 # `xrpc-mcp`
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/juanmenesesxcom-sudo/xrpc-mcp)
+[![xrpc-mcp MCP server](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp)
 
 Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **21 MCP tools**, **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
 
@@ -43,7 +44,7 @@ CLI flags:
 ## Tools Exposed (21)
 
 ### Core RPC, Bitcoin & Onboarding
-1. `xrpc_register` — Provision a free API key (250,000 credits, 30 req/s, zero email, zero KYC)
+1. `xrpc_register` — Provision a free API key (250,000 credits, 10 req/s trial tier, zero email, zero KYC)
 2. `xrpc_balance` — Check remaining credits, tier, and served request count
 3. `xrpc_list_plans` — Prepaid plans, live USD-anchored quotes, credit weights, and `L402`/`x402` rails
 4. `xrpc_create_invoice` — Create `LIGHTNING`, `USDC`, `USDT`, `BTC`, `XMR`, `L402`, or `X402` top-ups
@@ -74,9 +75,16 @@ CLI flags:
 ## Pricing (Zero-KYC, Non-Expiring Credits)
 
 - **Anonymous RPC (no key):** `3 req/s` (burst `6`), `25,000 reqs/day/IP` for standard calls (heavy `debug_*`/`trace_*` require a free API key).
-- **Free API Key:** `250,000` welcome credits, `30 req/s`, zero email / zero KYC (`xrpc_register` or `POST https://xrpc.sh/register`).
+- **Free API Key (`trial`):** `250,000` welcome credits, `10 req/s` (burst `15`), zero email / zero KYC (`xrpc_register` or `POST https://xrpc.sh/register`).
 - **Prepaid top-ups (never expire):** `starter` **$2.00 / 1M** (`30 req/s`) · `pro` **$15.00 / 10M** (`100 req/s`) · `whale` **$50.00 / 50M** (`300 req/s`).
 - **Autonomous rails:** Bitcoin Lightning (`L402`), USDC on Base (`x402`), plus `USDC`, `USDT`, `BTC`, and `XMR` (live USD-anchored quotes via `GET https://xrpc.sh/plans`).
+
+## Glama MCP Server Listing
+
+You can inspect `xrpc-mcp` on [Glama MCP Servers](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp) before installing it:
+
+- browse all 21 tools and check the server's quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Discovery & Documentation
 
