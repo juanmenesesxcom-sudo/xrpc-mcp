@@ -3,7 +3,7 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/juanmenesesxcom-sudo/xrpc-mcp)
 [![xrpc-mcp MCP server](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp)
 
-Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **21 MCP tools**, **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
+Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **24 MCP tools**, **Indexed Multichain Explorers** ([scan.xrpc.sh](https://scan.xrpc.sh) Optimism · [scan-avax.xrpc.sh](https://scan-avax.xrpc.sh) Avalanche C-Chain), **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
 
 ## Quick Setup (Remote Streamable HTTP — Recommended)
 
@@ -38,10 +38,10 @@ Environment variables:
 - `XRPC_API_KEY` (optional — can also be provisioned on the fly via `xrpc_register`)
 
 CLI flags:
-- `--version` / `-v` — Print bridge version (`1.4.0`)
+- `--version` / `-v` — Print bridge version (`1.5.0`)
 - `--help` / `-h` — Print usage and environment variables
 
-## Tools Exposed (21)
+## Tools Exposed (24)
 
 ### Core RPC, Bitcoin & Onboarding
 1. `xrpc_register` — Provision a free API key (250,000 credits, 10 req/s trial tier, zero email, zero KYC)
@@ -72,9 +72,14 @@ CLI flags:
 20. `xrpc_gas_oracle` — Real-time sub-gwei EIP-1559/legacy EVM gas tiers & Bitcoin `sat/vB` fees (**free, `0` cr**)
 21. `xrpc_send_protected_tx` — Multi-chain Anti-MEV private builders/sequencers + optional `tx_preview` Anti-Drainer gate (`25` / `75` cr)
 
+### XRPC Explorer & Indexed Multichain API (`scan.xrpc.sh` & `scan-avax.xrpc.sh`)
+22. `xrpc_indexed_wallet_summary` — Indexed wallet overview (`optimism`, `avalanche`): native balance, contract/verified flags, tx & token transfer counts (`15` cr)
+23. `xrpc_indexed_tx_details` — Decoded transaction details, internal transactions, token transfers, and event logs (`15` cr)
+24. `xrpc_indexed_token_transfers` — Paginated ERC-20, ERC-721, and ERC-1155 token transfers for an address (`20` cr)
+
 ## Pricing (Zero-KYC, Non-Expiring Credits)
 
-- **Anonymous RPC (no key):** `3 req/s` (burst `6`), `25,000 reqs/day/IP` for standard calls (heavy `debug_*`/`trace_*` require a free API key).
+- **Anonymous RPC (no key):** `3 req/s` (burst `6`), `2,500 reqs/day/IP` for standard calls (heavy `debug_*`/`trace_*` require a free API key).
 - **Free API Key (`trial`):** `250,000` welcome credits, `10 req/s` (burst `15`), zero email / zero KYC (`xrpc_register` or `POST https://xrpc.sh/register`).
 - **Prepaid top-ups (never expire):** `starter` **$2.00 / 1M** (`30 req/s`) · `pro` **$15.00 / 10M** (`100 req/s`) · `whale` **$50.00 / 50M** (`300 req/s`).
 - **Autonomous rails:** Bitcoin Lightning (`L402`), USDC on Base (`x402`), plus `USDC`, `USDT`, `BTC`, and `XMR` (live USD-anchored quotes via `GET https://xrpc.sh/plans`).
@@ -83,11 +88,12 @@ CLI flags:
 
 You can inspect `xrpc-mcp` on [Glama MCP Servers](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp) before installing it:
 
-- browse all 21 tools and check the server's quality score
+- browse all 24 tools and check the server's quality score
 - test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Discovery & Documentation
 
+- Explorers (Free UI): [`https://scan.xrpc.sh`](https://scan.xrpc.sh) (Optimism) · [`https://scan-avax.xrpc.sh`](https://scan-avax.xrpc.sh) (Avalanche C-Chain)
 - Agent Skill (Markdown): [`https://xrpc.sh/skill.md`](https://xrpc.sh/skill.md)
 - LLMs Guide (Full): [`https://xrpc.sh/llms-full.txt`](https://xrpc.sh/llms-full.txt)
 - LLMs Summary: [`https://xrpc.sh/llms.txt`](https://xrpc.sh/llms.txt)

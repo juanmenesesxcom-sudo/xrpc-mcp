@@ -9,7 +9,7 @@ import readline from "node:readline";
 
 const MCP_URL = process.env.XRPC_MCP_URL || "https://xrpc.sh/mcp";
 const API_KEY = process.env.XRPC_API_KEY || "";
-const PKG_VERSION = "1.4.0";
+const PKG_VERSION = "1.5.0";
 
 if (process.argv.includes("--version") || process.argv.includes("-v")) {
   process.stdout.write(`${PKG_VERSION}\n`);
