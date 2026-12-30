@@ -38,7 +38,7 @@ Environment variables:
 - `XRPC_API_KEY` (optional — can also be provisioned on the fly via `xrpc_register`)
 
 CLI flags:
-- `--version` / `-v` — Print bridge version (`1.5.0`)
+- `--version` / `-v` — Print bridge version (`1.5.1`)
 - `--help` / `-h` — Print usage and environment variables
 
 ## Tools Exposed (24)
@@ -81,8 +81,11 @@ CLI flags:
 
 - **Anonymous RPC (no key):** `3 req/s` (burst `6`), `2,500 reqs/day/IP` for standard calls (heavy `debug_*`/`trace_*` require a free API key).
 - **Free API Key (`trial`):** `250,000` welcome credits, `10 req/s` (burst `15`), zero email / zero KYC (`xrpc_register` or `POST https://xrpc.sh/register`).
-- **Prepaid top-ups (never expire):** `starter` **$2.00 / 1M** (`30 req/s`) · `pro` **$15.00 / 10M** (`100 req/s`) · `whale` **$50.00 / 50M** (`300 req/s`).
-- **Autonomous rails:** Bitcoin Lightning (`L402`), USDC on Base (`x402`), plus `USDC`, `USDT`, `BTC`, and `XMR` (live USD-anchored quotes via `GET https://xrpc.sh/plans`).
+- **Prepaid top-ups (never expire):** `micro` **$0.25 / 100k** (`30 req/s`) · `starter` **$2.00 / 1M** (`30 req/s`) · `pro` **$15.00 / 10M** (`100 req/s`) · `whale` **$50.00 / 50M** (`300 req/s`).
+- **Autonomous rails & auto-topup:** Bitcoin Lightning (`L402`), USDC on Base (`x402`), plus `USDC`, `USDT`, `BTC`, and `XMR` (live USD-anchored quotes via `GET https://xrpc.sh/plans`). When balance drops low, responses include `X-Credits-Low: true` and `X-Topup-Url` pointing to `GET https://xrpc.sh/pay/x402/requirements?package=micro` so agents can self-fund without downtime or free-tier IP cooldown.
+
+### Core Architecture Note
+Self-hosted bare-metal full/archive nodes power core EVM, L2, Bitcoin, and Monero networks; additional chains use resilient multi-provider routing where applicable. No email, no OAuth, zero KYC.
 
 ## Glama MCP Server Listing
 

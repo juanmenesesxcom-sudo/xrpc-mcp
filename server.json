@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "sh.xrpc/mcp",
   "title": "XRPC Multi-Chain Blockchain RPC & Bot Suite",
-  "description": "Zero-KYC RPC, Explorer & Bot Suite (24 tools: Indexed API, Gas, Anti-MEV, Honeypot) + L402/x402.",
-  "version": "1.5.0",
+  "description": "Zero-KYC RPC, Explorer & Bot Suite (24 tools) from $0.25 micro via L402/x402.",
+  "version": "1.5.1",
   "websiteUrl": "https://xrpc.sh",
   "remotes": [
     {
@@ -15,7 +15,7 @@
     {
       "registryType": "npm",
       "identifier": "xrpc-mcp",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "transport": {
         "type": "stdio"
       }
