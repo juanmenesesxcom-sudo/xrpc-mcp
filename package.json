@@ -1,6 +1,6 @@
 {
   "name": "xrpc-mcp",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "mcpName": "sh.xrpc/mcp",
   "description": "Official MCP stdio bridge for xrpc.sh / xrpc.cl — zero-KYC multi-chain RPC & Explorer (24 tools: Indexed Explorer API, Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot, Anti-Drainer, Webhooks), paid from $0.25 micro via Lightning L402 and Base USDC x402.",
   "homepage": "https://xrpc.sh",

@@ -73,8 +73,8 @@ CLI flags:
 20. `xrpc_gas_oracle` — Real-time sub-gwei EIP-1559/legacy EVM gas tiers & Bitcoin `sat/vB` fees (**free, `0` cr**)
 21. `xrpc_send_protected_tx` — Multi-chain Anti-MEV private builders/sequencers + optional `tx_preview` Anti-Drainer gate (`25` / `75` cr)
 
-### XRPC Explorer & Indexed Multichain API (`scan.xrpc.sh` & `scan-avax.xrpc.sh`)
-22. `xrpc_indexed_wallet_summary` — Indexed wallet overview (`optimism`, `avalanche`): native balance, contract/verified flags, tx & token transfer counts (`15` cr)
+### XRPC Explorers & Indexed Multichain API (`scan.xrpc.sh`, `scan-avax.xrpc.sh`, `scan-arb.xrpc.sh`)
+22. `xrpc_indexed_wallet_summary` — Indexed wallet overview (`optimism`, `avalanche`, `arbitrum`): native balance, contract/verified flags, tx & token transfer counts (`15` cr)
 23. `xrpc_indexed_tx_details` — Decoded transaction details, internal transactions, token transfers, and event logs (`15` cr)
 24. `xrpc_indexed_token_transfers` — Paginated ERC-20, ERC-721, and ERC-1155 token transfers for an address (`20` cr)
 
@@ -82,8 +82,9 @@ CLI flags:
 
 - **Anonymous RPC (no key):** `3 req/s` (burst `6`), `2,500 reqs/day/IP` for standard calls (heavy `debug_*`/`trace_*` require a free API key).
 - **Free API Key (`trial`):** `250,000` welcome credits, `10 req/s` (burst `15`), zero email / zero KYC (`xrpc_register` or `POST https://xrpc.sh/register`).
+- **1-Step Zero-Key Guest Invoice:** `xrpc_create_invoice` (or `POST https://xrpc.sh/invoice/create`) works **without** an API key and returns `provisioned_api_key` (`0` initial credits, activates automatically upon payment).
 - **Prepaid top-ups (never expire):** `micro` **$0.25 / 100k** (`30 req/s`) · `starter` **$2.00 / 1M** (`30 req/s`) · `pro` **$15.00 / 10M** (`100 req/s`) · `whale` **$50.00 / 50M** (`300 req/s`).
-- **Autonomous rails & auto-topup:** Bitcoin Lightning (`L402`), USDC on Base (`x402`), plus `USDC`, `USDT`, `BTC`, and `XMR` (live USD-anchored quotes via `GET https://xrpc.sh/plans`). When balance drops low, responses include `X-Credits-Low: true` and `X-Topup-Url` pointing to `GET https://xrpc.sh/pay/x402/requirements?package=micro` so agents can self-fund without downtime or free-tier IP cooldown.
+- **Autonomous rails & auto-topup:** Bitcoin Lightning (`L402`), USDC on Base (**`x402 v2`** `PAYMENT-REQUIRED` + v1-compatible `X-PAYMENT-REQUIRED`, Bazaar catalog `GET https://xrpc.sh/discovery/resources`), plus `USDC`, `USDT`, `BTC`, and `XMR` (live USD-anchored quotes via `GET https://xrpc.sh/plans`). When balance drops low, responses include `X-Credits-Low: true` and `X-Topup-Url` pointing to `GET https://xrpc.sh/pay/x402/requirements?package=micro` so agents can self-fund without downtime or free-tier IP cooldown.
 
 ### Core Architecture Note
 Self-hosted bare-metal full/archive nodes power core EVM, L2, Bitcoin, and Monero networks; additional chains use resilient multi-provider routing where applicable. No email, no OAuth, zero KYC.
@@ -97,7 +98,8 @@ You can inspect `xrpc-mcp` on [Glama MCP Servers](https://glama.ai/mcp/servers/@
 
 ## Discovery & Documentation
 
-- Explorers (Free UI): [`https://scan.xrpc.sh`](https://scan.xrpc.sh) (Optimism) · [`https://scan-avax.xrpc.sh`](https://scan-avax.xrpc.sh) (Avalanche C-Chain)
+- Explorers (Free UI): [`https://scan.xrpc.sh`](https://scan.xrpc.sh) (Optimism) · [`https://scan-avax.xrpc.sh`](https://scan-avax.xrpc.sh) (Avalanche C-Chain) · [`https://scan-arb.xrpc.sh`](https://scan-arb.xrpc.sh) (Arbitrum One)
+- x402 v2 Bazaar Catalog: [`https://xrpc.sh/discovery/resources`](https://xrpc.sh/discovery/resources)
 - Agent Skill (Markdown): [`https://xrpc.sh/skill.md`](https://xrpc.sh/skill.md)
 - LLMs Guide (Full): [`https://xrpc.sh/llms-full.txt`](https://xrpc.sh/llms-full.txt)
 - LLMs Summary: [`https://xrpc.sh/llms.txt`](https://xrpc.sh/llms.txt)
