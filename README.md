@@ -4,7 +4,7 @@
 [![xrpc-mcp MCP server](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@juanmenesesxcom-sudo/xrpc-mcp)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-juanmenesesxcom-sudo-xrpc-mcp-7d520bec/badge.svg)](https://www.tensorblock.co/mcp/servers/github-juanmenesesxcom-sudo-xrpc-mcp-7d520bec)
 
-Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **24 MCP tools**, **Indexed Multichain Explorers** ([scan.xrpc.sh](https://scan.xrpc.sh) Optimism · [scan-avax.xrpc.sh](https://scan-avax.xrpc.sh) Avalanche C-Chain · [scan-arb.xrpc.sh](https://scan-arb.xrpc.sh) Arbitrum One), **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
+Official zero-dependency **Model Context Protocol (MCP)** stdio bridge for **[xrpc.sh](https://xrpc.sh)** (mirror: **[xrpc.cl](https://xrpc.cl)**) — zero-KYC multi-chain blockchain RPC (**15 networks**) with **24 MCP tools**, **Indexed Multichain Explorers** ([scan.xrpc.sh](https://scan.xrpc.sh) Optimism · [scan-avax.xrpc.sh](https://scan-avax.xrpc.sh) Avalanche C-Chain · [scan-arb.xrpc.sh](https://scan-arb.xrpc.sh) Arbitrum One · [scan-base.xrpc.sh](https://scan-base.xrpc.sh) Base), **250,000 free welcome credits** (no email required), **Bot Suite Pro** (Smart Gas Oracle, Anti-MEV, Multi-Tx Bundles, Anti-Honeypot Scanner), **Webhooks Pro**, **Lightning `L402`**, and **Base USDC `x402`** autonomous payments.
 
 ## Quick Setup (Remote Streamable HTTP — Recommended)
 
@@ -39,7 +39,7 @@ Environment variables:
 - `XRPC_API_KEY` (optional — can also be provisioned on the fly via `xrpc_register`)
 
 CLI flags:
-- `--version` / `-v` — Print bridge version (`1.5.1`)
+- `--version` / `-v` — Print bridge version (`1.5.3`)
 - `--help` / `-h` — Print usage and environment variables
 
 ## Tools Exposed (24)
@@ -73,8 +73,8 @@ CLI flags:
 20. `xrpc_gas_oracle` — Real-time sub-gwei EIP-1559/legacy EVM gas tiers & Bitcoin `sat/vB` fees (**free, `0` cr**)
 21. `xrpc_send_protected_tx` — Multi-chain Anti-MEV private builders/sequencers + optional `tx_preview` Anti-Drainer gate (`25` / `75` cr)
 
-### XRPC Explorers & Indexed Multichain API (`scan.xrpc.sh`, `scan-avax.xrpc.sh`, `scan-arb.xrpc.sh`)
-22. `xrpc_indexed_wallet_summary` — Indexed wallet overview (`optimism`, `avalanche`, `arbitrum`): native balance, contract/verified flags, tx & token transfer counts (`15` cr)
+### XRPC Explorers & Indexed Multichain API (`scan.xrpc.sh`, `scan-avax.xrpc.sh`, `scan-arb.xrpc.sh`, `scan-base.xrpc.sh`)
+22. `xrpc_indexed_wallet_summary` — Indexed wallet overview (`optimism`, `avalanche`, `arbitrum`, `base`): native balance, contract/verified flags, tx & token transfer counts (`15` cr)
 23. `xrpc_indexed_tx_details` — Decoded transaction details, internal transactions, token transfers, and event logs (`15` cr)
 24. `xrpc_indexed_token_transfers` — Paginated ERC-20, ERC-721, and ERC-1155 token transfers for an address (`20` cr)
 
@@ -98,7 +98,7 @@ You can inspect `xrpc-mcp` on [Glama MCP Servers](https://glama.ai/mcp/servers/@
 
 ## Discovery & Documentation
 
-- Explorers (Free UI): [`https://scan.xrpc.sh`](https://scan.xrpc.sh) (Optimism) · [`https://scan-avax.xrpc.sh`](https://scan-avax.xrpc.sh) (Avalanche C-Chain) · [`https://scan-arb.xrpc.sh`](https://scan-arb.xrpc.sh) (Arbitrum One)
+- Explorers (Free UI): [`https://scan.xrpc.sh`](https://scan.xrpc.sh) (Optimism) · [`https://scan-avax.xrpc.sh`](https://scan-avax.xrpc.sh) (Avalanche C-Chain) · [`https://scan-arb.xrpc.sh`](https://scan-arb.xrpc.sh) (Arbitrum One) · [`https://scan-base.xrpc.sh`](https://scan-base.xrpc.sh) (Base)
 - x402 v2 Bazaar Catalog: [`https://xrpc.sh/discovery/resources`](https://xrpc.sh/discovery/resources)
 - Agent Skill (Markdown): [`https://xrpc.sh/skill.md`](https://xrpc.sh/skill.md)
 - LLMs Guide (Full): [`https://xrpc.sh/llms-full.txt`](https://xrpc.sh/llms-full.txt)
